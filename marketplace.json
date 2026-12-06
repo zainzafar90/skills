@@ -18,7 +18,7 @@
     {
       "name": "lean",
       "path": "skills/lean/SKILL.md",
-      "description": "Cuts the current change down to the least code that works, strips comments that narrate the code, and applies the fixes."
+      "description": "Cuts a change down to the least code and indirection that works, flattens pass-through layers and signal threading, strips narrating comments, and applies the fixes."
     },
     {
       "name": "commit",
@@ -74,6 +74,36 @@
       "name": "read-me-right",
       "path": "skills/read-me-right/SKILL.md",
       "description": "Writes a crafted, short README: centred logo, one-line pitch, hero screenshot, the main jobs step by step, and everything else folded into collapsible sections, all checked against the code."
+    },
+    {
+      "name": "statechart-machines",
+      "path": "skills/statechart-machines/SKILL.md",
+      "description": "Encodes stateful lifecycles as event-driven machines verified by BFS state-space checks and enforced atomically in PostgreSQL."
+    },
+    {
+      "name": "interrogate",
+      "path": "skills/interrogate/SKILL.md",
+      "description": "Adversarial review of a spec, design, or diff that hunts broken premises, coupled side effects, concurrency bugs, and security gaps."
+    },
+    {
+      "name": "blast-radius",
+      "path": "skills/blast-radius/SKILL.md",
+      "description": "Maps everything outside a diff that a change can silently break across callers, SQL, wire contracts, caches, and mixed-version deploys."
+    },
+    {
+      "name": "architect",
+      "path": "skills/architect/SKILL.md",
+      "description": "Designs call sites, discriminated types, pure-vs-IO boundaries, and one-way doors before writing implementation code."
+    },
+    {
+      "name": "trace-first",
+      "path": "skills/trace-first/SKILL.md",
+      "description": "Read-only runtime and git-history tracing before modifying unfamiliar code, scripts, or safeguards."
+    },
+    {
+      "name": "encode-rule",
+      "path": "skills/encode-rule/SKILL.md",
+      "description": "Converts recurring mistakes from fragile prose rules into mechanical type, database, lint, or test checks and deletes the redundant prose."
     }
   ]
 }
